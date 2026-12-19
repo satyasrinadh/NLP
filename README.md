@@ -1,19 +1,4 @@
 Natural Language Processing (NLP) Notes 📚
-A beginner-friendly GitHub guide to NLP, NLU, NLG, text preprocessing, linguistic analysis, and text vectorization, with examples and practical Python snippets.
-📑 Table of Contents
-What is NLP?
-NLU vs NLG
-Tokenization
-Stemming
-Lemmatization
-Named Entity Recognition (NER)
-Part-of-Speech (POS) Tagging
-Bag of Words (BoW)
-TF-IDF
-Embeddings
-Comparison and Workflow
-Try It With Python
-References
 ---
 1. What is NLP?
 Natural Language Processing (NLP) is a field of artificial intelligence and computer science that helps computers process, analyze, interpret, and generate human language such as text and speech.
